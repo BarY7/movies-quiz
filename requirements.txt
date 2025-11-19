@@ -1,0 +1,11 @@
+# Google Cloud Functions Framework
+functions-framework==3.*
+
+# Google Cloud Firestore
+google-cloud-firestore==2.*
+
+# HTTP requests for TMDB API
+requests==2.*
+
+# Flask (required by functions-framework)
+Flask==3.*
